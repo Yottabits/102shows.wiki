@@ -1,6 +1,4 @@
-# MQTT
-
-## Paths
+# Paths
 
    led/<sys-name>/show/<show-name>/<command>
 
