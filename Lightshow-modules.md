@@ -1,4 +1,7 @@
-# requirements
+# developing own Lightshows
+a lightweight example is `lightshows/clear.py`
+
+## requirements/interface
 * the module is a python **file**, stored in the `lightshows/` folder  
   *for example `lightshows/MyShow.py`*
 
