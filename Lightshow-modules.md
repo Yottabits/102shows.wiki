@@ -9,7 +9,7 @@ a lightweight example is `lightshows/clear.py`
    *for example `__all__ = ['foo', 'bar', 'MyShow']`*
 
 * it must be registered under `shows` in the `config.py` file  
-  *for example `shows = {'foo': lightshows.foo, 'bar': lightshows.bar, 'MyShow': lightshows.MyShow}`*
+  *for example `shows = {'foo': foo, 'bar': bar, 'MyShow': MyShow}`*
 
 * There must be at least two functions implemented:
     * **`run(strip: APA102, conf, parameters: dict)`**:
