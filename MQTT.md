@@ -15,3 +15,6 @@ The MQTT controller asks the lightshow process kindly to join and after a timeou
 
 ### `brightness`
 The MQTT controller sets the brightness prefix (0 to 31) for all the LEDs in the strip and then invokes `strip.show()`
+
+## What lightshows can do
+As each lightshow gets the global `conf` object it can itself subscribe to MQTT messages and respond to them,
