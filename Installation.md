@@ -6,4 +6,30 @@
    - it delivers a nice web interface
    - it sends the MQTT messages to the server
 
-For the two elements to be able to communicate (via MQTT) you need an MQTT broker, e.g. Mosquitto
+For the two elements to be able to communicate (via MQTT) you need additionaly
+ - an **MQTT broker**, for example mosquitto
+
+All of these can run on the same Raspberry Pi but only the server has to.
+
+# Installing 102shows
+
+## MQTT broker
+If you already have an MQTT broker in your network, you can use it. Else, install `mosquitto` via `sudo apt-get install mosquitto`. In any case, you will need the host, port (and maybe access credentials) of your MQTT broker for later.
+
+## Server
+
+### 1. Prerequisites
+You will need Python3 and the [Paho MQTT library](https://pypi.python.org/pypi/paho-mqtt) which is best installed via pip:
+
+    sudo apt-get update
+    sudo apt-get install python3 python3-pip
+    pip3 install paho-mqtt
+
+### 2. Getting the code
+Download the latest release of 102shows from https://github.com/Yottabits/102shows/releases/ and unzip it where you would like it to install.
+
+### 3. Configure the server
+In the folder `server`, copy `config.example.py` to `config.py`, uncomment and fill out the sample setting directives in config.py. The resulting file could look like [this](https://gist.github.com/sleiner/dd967b20d555e78f1d3d67b7aa49324a)
+
+### 4. Run the server
+Run `python3 /path/to/102shows/server/server.py`
