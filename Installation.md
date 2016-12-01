@@ -11,6 +11,8 @@ For the two elements to be able to communicate (via MQTT) you need additionaly
 
 All of these can run on the same Raspberry Pi but only the server has to.
 
+***
+
 # Installing 102shows
 
 ## MQTT broker
@@ -33,3 +35,15 @@ In the folder `server`, copy `config.example.py` to `config.py`, uncomment and f
 
 ### 4. Run the server
 Run `python3 /path/to/102shows/server/server.py`
+
+
+## Web UI
+
+### 1. Prerequisites
+The web UI depends on [Node-RED](https://nodered.org/) with the [dashboard](https://flows.nodered.org/node/node-red-dashboard) add-on. 
+
+- Install node.js with npm: `sudo apt-get install nodejs` (not necessary on Raspbian)
+- Update npm: `sudo npm install npm@latest -g` (not necessary on Raspbian)
+- Install Node-RED: `sudo npm install -g node-red` (not necessary on Raspbian)
+
+- Install the Node-RED dashboard add-on (note that you have any previous versions of node-red-contrib-ui etc.): `npm install node-red-dashboard`
