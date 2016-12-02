@@ -42,8 +42,36 @@ Run `python3 /path/to/102shows/server/server.py`
 ### 1. Prerequisites
 The web UI depends on [Node-RED](https://nodered.org/) with the [dashboard](https://flows.nodered.org/node/node-red-dashboard) add-on. 
 
-- Install node.js with npm: `sudo apt-get install nodejs` (not necessary on Raspbian)
+- Install node.js (including npm): `sudo apt-get install nodejs` (not necessary on Raspbian)
 - Update npm: `sudo npm install npm@latest -g` (not necessary on Raspbian)
 - Install Node-RED: `sudo npm install -g node-red` (not necessary on Raspbian)
+- Install the Node-RED dashboard add-on (**note that you have any previous versions of node-red-contrib-ui etc.**): `npm install node-red-dashboard`
 
-- Install the Node-RED dashboard add-on (note that you have any previous versions of node-red-contrib-ui etc.): `npm install node-red-dashboard`
+### 2. Start Node-RED
+Execute `node-red` on a console. The Node-RED administration interface should now be available on `http://localhost:1880`
+
+**Raspberry Pi tip:** If you want Node-RED to automatically start on boot, execute: `sudo systemctl enable nodered.service`
+
+### 2. Getting the code
+If not already done on this machine, download the latest release of 102shows from https://github.com/Yottabits/102shows/releases/ and unzip it where you would like it to install.
+
+### 3. Paste it into Node-RED
+Copy from the 102shows package: all contents of the file `ui/nodered.json`
+Go to the Node-RED admin interface and in the main menu (upper right corner) choose *Import* >> *Clipboard* and paste the code you copied earlier into the window that is opening. Confirm with *Import*
+
+You should now see the flow **LED control**
+
+### 4. Configure Node-RED
+In the upper left of **LED control** there is a node named **global settings**. Double-click on it to open it and modify the preferences in the code so that they match the settings in your server-side *config.py*.
+
+Save with *Done* and hit the red *deploy* button on the upper right.
+
+### 5. Have fun 😄 
+The UI is now available on `http://localhost:1880/ui` and you should be able to control your LED strips from there 👍 
+
+
+***
+
+
+# Trouble?
+open an issue on GitHub or write an email to 102shows@leiner.me
