@@ -14,7 +14,7 @@ If the show calls the parameters valid, the controller starts a new process wher
 The MQTT controller asks the lightshow process kindly to join and after a timeout (usually less than a second) terminates the lightshow process if still running. Then the controller clears the LED strip buffer (without invoking `strip.show()`)
 
 ### `brightness`
-The MQTT controller sets the brightness prefix (0 to 31) for all the LEDs in the strip and then invokes `strip.show()`
+The MQTT controller sets the brightness prefix (0 to 100) for all the LEDs in the strip and then invokes `strip.show()`
 
 ## What lightshows can do
 As each lightshow gets the global `conf` object it can itself subscribe to MQTT messages and respond to them.
