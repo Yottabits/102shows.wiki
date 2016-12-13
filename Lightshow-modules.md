@@ -6,26 +6,32 @@ a lightweight example is `lightshows/clear.py`
    *for example `myshow.py`*
 
 * the module must be registered in the list `__all__` in `lightshows/__init__.py`  
-   *for example `__all__ = ['foo', 'bar', 'myshow']`*
+   *for example:* 
+```python
+__all__ = ['foo', 'bar', 'myshow']
+```
 
 * all lightshows should inherit the basic lightshow template under `lightshows/templates/base.py`   
    *for example:*
+```python
+from lightshows.templates.base import *
 
-        from lightshows.templates.base import *
-        
-        def MyShow(Lightshow):
-            def run(self):
-                ...
-        
-            def check_runnable(self):
-                ...
-            
-            def set_parameter(self):
-                ...
+def MyShow(Lightshow):
+    def run(self):
+        ...
 
+    def check_runnable(self):
+        ...
+    
+    def set_parameter(self):
+        ...
+```
 
 * it must be registered under `shows` in the `config.py` file  
-  *for example `configuration.shows('MyShow') = myshow.MyShow`*
+  *for example:*
+```python
+configuration.shows('MyShow') = myshow.MyShow
+```
 
 ### class parameters
 
