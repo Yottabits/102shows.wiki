@@ -28,7 +28,7 @@ You will need Python3 and the [Paho MQTT library](https://pypi.python.org/pypi/p
     pip3 install paho-mqtt
 
 ### 2. Getting the code
-Download the latest release of 102shows from https://github.com/Yottabits/102shows/releases/ and unzip it where you would like it to install.
+Download the latest release of 102shows as [tar](https://api.github.com/repos/Yottabits/102shows/tarball) or [zip](https://api.github.com/repos/Yottabits/102shows/zipball) and unpack it where you would like it to install.
 
 ### 3. Configure the server
 In the folder `server`, copy `config.example.py` to `config.py`, uncomment and fill out the sample setting directives in config.py. The resulting file could look like [this](https://gist.github.com/sleiner/dd967b20d555e78f1d3d67b7aa49324a)
