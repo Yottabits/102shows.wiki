@@ -52,11 +52,8 @@ Execute `node-red` on a console. The Node-RED administration interface should no
 
 **Raspberry Pi tip:** If you want Node-RED to automatically start on boot, execute: `sudo systemctl enable nodered.service`
 
-### 2. Getting the code
-If not already done on this machine, download the latest release of 102shows from https://github.com/Yottabits/102shows/releases/ and unzip it where you would like it to install.
-
 ### 3. Paste it into Node-RED
-Copy from the 102shows package: all contents of the file `ui/nodered.json`
+Copy the contents of [ui/nodered.json](https://raw.githubusercontent.com/Yottabits/102shows/stable/ui/nodered.json) into the clipboard.
 Go to the Node-RED admin interface and in the main menu (upper right corner) choose *Import* >> *Clipboard* and paste the code you copied earlier into the window that is opening. Confirm with *Import*
 
 You should now see the flow **LED control**
