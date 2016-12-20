@@ -45,7 +45,7 @@ The web UI depends on [Node-RED](https://nodered.org/) with the [dashboard](http
 - Install node.js (including npm): `sudo apt-get install nodejs` (not necessary on Raspbian)
 - Update npm: `sudo npm install npm@latest -g` (not necessary on Raspbian)
 - Install Node-RED: `sudo npm install -g node-red` (not necessary on Raspbian)
-- Install the Node-RED dashboard add-on (**note that you have any previous versions of node-red-contrib-ui etc.**): `npm install node-red-dashboard`
+- Install the Node-RED dashboard add-on (**note that you have to uninstall any previous versions of node-red-contrib-ui etc.**): `npm install node-red-dashboard`
 
 ### 2. Start Node-RED
 Execute `node-red` on a console. The Node-RED administration interface should now be available on `http://localhost:1880`
