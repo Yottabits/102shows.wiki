@@ -20,8 +20,12 @@ If you already have an MQTT broker in your network, you can use it. Else, instal
 
 ## Server
 
+_For installing the server on Raspbian, there is a quasi-one-liner which you can run in the folder you want to install 102shows in:_
+
+    wget -q -O 102s-setup.sh https://git.io/v1x1q; chmod +x 102s-setup.sh; ./102s-setup.sh; rm 102s-setup.sh
+
 ### 1. Prerequisites
-You will need Python3 and the [Paho MQTT library](https://pypi.python.org/pypi/paho-mqtt) which is best installed via pip:
+You will need Python 3 and the [Paho MQTT library](https://pypi.python.org/pypi/paho-mqtt) which is best installed via pip:
 
     sudo apt-get update
     sudo apt-get install python3 python3-pip
@@ -31,7 +35,7 @@ You will need Python3 and the [Paho MQTT library](https://pypi.python.org/pypi/p
 Download the latest release of 102shows as [tar](https://api.github.com/repos/Yottabits/102shows/tarball) or [zip](https://api.github.com/repos/Yottabits/102shows/zipball) and unpack it where you would like it to install.
 
 ### 3. Configure the server
-In the folder `server`, copy `config.example.py` to `config.py`, uncomment and fill out the sample setting directives in config.py. The resulting file could look like [this](https://gist.github.com/sleiner/dd967b20d555e78f1d3d67b7aa49324a)
+In the folder `server`, copy `config.example.yml` to `config.yml`, uncomment and fill out the sample setting directives in config.yml. The resulting file could look like [this](https://gist.github.com/sleiner/dd967b20d555e78f1d3d67b7aa49324a)
 
 ### 4. Run the server
 Run `python3 /path/to/102shows/server/server.py`
