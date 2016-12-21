@@ -25,11 +25,17 @@ _For installing the server on Raspbian, there is a quasi-one-liner which you can
     wget -q -O 102s-setup.sh https://git.io/v1x1q; chmod +x 102s-setup.sh; ./102s-setup.sh; rm 102s-setup.sh
 
 ### 1. Prerequisites
-You will need Python 3 and the [Paho MQTT library](https://pypi.python.org/pypi/paho-mqtt) which is best installed via pip:
+You will need Python 3 with the following packages:
+ - [coloredlogs](https://pypi.python.org/pypi/coloredlogs)
+ - [orderedattrdict](https://pypi.python.org/pypi/orderedattrdict)
+ - [paho-mqtt](https://pypi.python.org/pypi/paho-mqtt)
 
-    sudo apt-get update
-    sudo apt-get install python3 python3-pip
-    pip3 install paho-mqtt
+Install them with:
+```
+sudo apt-get update
+sudo apt-get install python3 python3-pip
+pip3 install paho-mqtt
+```
 
 ### 2. Getting the code
 Download the latest release of 102shows as [tar](https://api.github.com/repos/Yottabits/102shows/tarball) or [zip](https://api.github.com/repos/Yottabits/102shows/zipball) and unpack it where you would like it to install.
