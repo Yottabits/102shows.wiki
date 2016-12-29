@@ -1,7 +1,7 @@
-_102shows version: 0.2_
+_102shows version: 0.2_    
 
-# Developing Lightshows
-a lightweight example is `lightshows/clear.py`
+### an example at the beginning
+a lightweight example is `lightshows/solidcolor.py`
 
 ## formal interface
 * any show should reside in its own file (*aka module*) under `server/lightshows/`   
