@@ -1,3 +1,5 @@
+_102shows version: 0.2_
+
 # Developing Lightshows
 a lightweight example is `lightshows/clear.py`
 
