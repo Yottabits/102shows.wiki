@@ -2,4 +2,4 @@
    * [[Mosquitto]]
 * [[Developing for 102shows|Developing]]
    * [[MQTT]]
-   * [[Lightshows|Lightshow-modules]]
+   * [[Lightshows|Developing-Lightshows]]
