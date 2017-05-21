@@ -1,0 +1,1 @@
+# The documentation has moved to [a new shiny place](https://102shows.readthedocs.io/) 👍 
